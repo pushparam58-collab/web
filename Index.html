@@ -1,0 +1,195 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sister Mary Grace</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;500;600&display=swap">
+<style>
+/* Layout: sticky name bar, hero with passport photo + welcome, scripture band, then profile sections in a two-column reading layout */
+:root{
+  --bg:#f5f6fa; --surface:#ffffff; --fg:#1d2433; --muted:#566079;
+  --accent:#243b6b; --gold:#a8812c; --line:#dde1ec; --tint:#e9edf7; --on-accent:#ffffff;
+  --display:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --body:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12172a; --surface:#1a2140; --fg:#e8ebf5; --muted:#a3acc6;
+  --accent:#9db4ee; --gold:#d9b765; --line:#2c3558; --tint:#212a4d; --on-accent:#12172a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12172a; --surface:#1a2140; --fg:#e8ebf5; --muted:#a3acc6;
+  --accent:#9db4ee; --gold:#d9b765; --line:#2c3558; --tint:#212a4d; --on-accent:#12172a; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.65 var(--body);margin:0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--line);
+  display:flex;gap:20px;align-items:center;justify-content:space-between;padding:12px 0;flex-wrap:wrap}
+nav b{font:600 1.35rem var(--display);color:var(--accent)}
+nav div{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover,a:focus-visible{color:var(--accent);outline:none;text-decoration:underline}
+.hero{display:grid;grid-template-columns:260px minmax(0,1fr);gap:48px;align-items:center;padding:56px 0 48px}
+.photo{margin:0}
+.frame{aspect-ratio:35/45;width:100%;background:var(--tint);border:1px solid var(--line);
+  padding:10px;border-radius:2px;box-shadow:0 14px 34px rgba(20,30,70,.16);position:relative;overflow:hidden}
+.frame img,.frame svg{width:100%;height:100%;object-fit:cover;display:block;background:var(--tint)}
+.photo label{display:inline-block;margin-top:12px;font-size:.82rem;color:var(--muted);cursor:pointer;border-bottom:1px dotted var(--muted)}
+.photo input{position:absolute;opacity:0;width:1px;height:1px}
+.photo input:focus-visible+label{outline:2px solid var(--accent);outline-offset:3px}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin:0 0 10px}
+h1{font:600 clamp(2.6rem,6vw,4.4rem)/1.02 var(--display);margin:0 0 6px;color:var(--accent);text-wrap:balance}
+.sub{color:var(--muted);margin:0 0 24px;font-size:1.05rem}
+.welcome{background:var(--surface);border:1px solid var(--line);padding:22px 26px;border-radius:4px}
+.welcome h2{font:600 1.5rem var(--display);margin:0 0 8px;color:var(--accent)}
+.welcome p{margin:0;max-width:62ch}
+.verse{background:var(--accent);color:var(--on-accent);margin:0 calc(-1*max(16px,env(safe-area-inset-left,0px)));
+  padding-block:52px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.verse blockquote{max-width:820px;margin:0 auto;text-align:center}
+.verse p{font:italic 500 clamp(1.4rem,3.2vw,2.15rem)/1.4 var(--display);margin:0 0 14px;text-wrap:balance}
+.verse cite{font-style:normal;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+section{padding:60px 0 6px;scroll-margin-top:70px}
+h2.t{font:600 2rem var(--display);color:var(--accent);margin:0 0 20px;display:flex;align-items:center;gap:14px}
+h2.t::after{content:"";flex:1;height:1px;background:var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:0 28px}
+dt,dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--muted);font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;padding-top:14px}
+dd{font-weight:500}
+p{max-width:64ch}
+.ministry{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.ministry li{background:var(--surface);border:1px solid var(--line);padding:18px;border-radius:4px;font-weight:500}
+.ministry small{display:block;color:var(--gold);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:20px 0 0;list-style:none}
+.chips li{background:var(--tint);color:var(--accent);padding:6px 16px;border-radius:99px;font-weight:600;font-size:.92rem}
+.vm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.vm div{background:var(--surface);border:1px solid var(--line);padding:24px;border-radius:4px}
+.vm h3{font:600 1.4rem var(--display);margin:0 0 8px;color:var(--accent)}
+.vm p{margin:0}
+.motto{text-align:center;padding:80px 0 70px}
+.motto p{font:italic 500 clamp(1.6rem,4vw,2.6rem)/1.3 var(--display);color:var(--accent);margin:0 auto;max-width:22ch;text-wrap:balance}
+.motto .eyebrow{margin-bottom:16px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:28px;padding-top:34px}
+  .photo{max-width:220px}
+  .cols,.vm{grid-template-columns:1fr}
+  dl{grid-template-columns:1fr;gap:0}
+  dt{border-bottom:0;padding-bottom:0}
+}
+</style>
+
+<div class="wrap">
+<nav>
+  <b>Sr. Mary Grace</b>
+  <div><a href="#about">About</a><a href="#education">Education</a><a href="#vocation">Vocation</a><a href="#ministry">Ministry</a><a href="#vision">Vision</a></div>
+</nav>
+
+<header class="hero">
+  <figure class="photo">
+    <div class="frame" id="frame">
+      <svg id="ph" viewBox="0 0 350 450" role="img" aria-label="Passport size photograph placeholder">
+        <rect width="350" height="450" fill="#dfe5f4"/>
+        <path d="M175 70c-52 0-92 42-92 100 0 20 5 36 12 48l-30 40 20 190h180l20-190-30-40c7-12 12-28 12-48 0-58-40-100-92-100z" fill="#1d2433"/>
+        <ellipse cx="175" cy="190" rx="62" ry="78" fill="#d8b497"/>
+        <path d="M105 175c10-70 130-90 140 0-20-30-55-48-70-48s-55 16-70 48z" fill="#1d2433"/>
+        <path d="M60 450c10-90 60-120 115-120s105 30 115 120z" fill="#1d2433"/>
+        <path d="M150 330l25 60 25-60z" fill="#fff"/>
+      </svg>
+    </div>
+    <input type="file" id="up" accept="image/*"><label for="up">Replace with your passport photo</label>
+  </figure>
+  <div>
+    <p class="eyebrow">Consecrated Religious Sister</p>
+    <h1>Sister Mary Grace</h1>
+    <p class="sub">Sister Mary Grace Thomas · Sisters of Charity of Mercy</p>
+    <div class="welcome">
+      <h2>Welcome</h2>
+      <p>Thank you for visiting my page. Here you will find a little about my journey, the vocation God placed in my heart, and the service I try to offer each day. May peace and blessings be with you.</p>
+    </div>
+  </div>
+</header>
+</div>
+
+<div class="verse">
+  <blockquote>
+    <p>“Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here am I; send me.”</p>
+    <cite>Isaiah 6:8 · KJV</cite>
+  </blockquote>
+</div>
+
+<div class="wrap">
+<section id="about">
+  <h2 class="t">Personal Details</h2>
+  <dl>
+    <dt>Name</dt><dd>Sister Mary Grace Thomas</dd>
+    <dt>Religious Name</dt><dd>Sister Mary Grace</dd>
+    <dt>Date of Birth</dt><dd>15 August 1985</dd>
+    <dt>Place of Birth</dt><dd>Kottayam, Kerala</dd>
+    <dt>Nationality</dt><dd>Indian</dd>
+    <dt>Congregation</dt><dd>Sisters of Charity of Mercy</dd>
+    <dt>First Profession</dt><dd>8 May 2008</dd>
+    <dt>Final Profession</dt><dd>8 May 2014</dd>
+  </dl>
+</section>
+
+<section id="education">
+  <h2 class="t">Educational Background</h2>
+  <p>Sister Mary Grace completed her basic education at St. Mary’s Girls High School and pursued further studies in Education and Theology. She has also received religious and spiritual formation as part of her journey towards consecrated life.</p>
+</section>
+
+<section id="vocation">
+  <h2 class="t">Vocation and Religious Journey</h2>
+  <p>Inspired by God’s calling, Sister Mary Grace embraced religious life with faith, dedication, and a spirit of service. Her vocation is rooted in prayer, commitment, simplicity, and love for humanity.</p>
+</section>
+
+<section id="ministry">
+  <h2 class="t">Mission and Ministry</h2>
+  <ul class="ministry">
+    <li><small>Teaching</small>Education and formation of children</li>
+    <li><small>Pastoral</small>Pastoral and spiritual activities</li>
+    <li><small>Community</small>Social and community development</li>
+    <li><small>Compassion</small>Care for the poor, sick, and marginalized</li>
+    <li><small>Faith</small>Evangelization and faith formation</li>
+  </ul>
+</section>
+
+<section id="qualities">
+  <h2 class="t">Personal Qualities</h2>
+  <p>She is a prayerful, compassionate, humble, disciplined, responsible, and hardworking person. She values community life, teamwork, mutual respect, and service to others.</p>
+  <ul class="chips"><li>Prayerful</li><li>Compassionate</li><li>Humble</li><li>Disciplined</li><li>Responsible</li><li>Hardworking</li></ul>
+</section>
+
+<section id="vision">
+  <h2 class="t">Vision and Mission</h2>
+  <div class="vm">
+    <div><h3>Vision</h3><p>To become a living witness of God’s love through her consecrated life.</p></div>
+    <div><h3>Mission</h3><p>To serve God and humanity with joy, faithfulness, compassion, and dedication.</p></div>
+  </div>
+</section>
+
+<section class="motto">
+  <p class="eyebrow">Personal Motto</p>
+  <p>“To serve with love, to live with faith, and to walk with God every day.”</p>
+</section>
+
+<footer>“Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.” Matthew 25:40</footer>
+</div>
+
+<script>
+(function(){
+  var frame=document.getElementById('frame'),KEY='sr-photo';
+  function show(src){
+    var img=new Image();img.alt='Passport size photograph of Sister Mary Grace';img.src=src;
+    frame.replaceChildren(img);
+  }
+  try{var s=localStorage.getItem(KEY);if(s)show(s)}catch(e){}
+  document.getElementById('up').addEventListener('change',function(e){
+    var f=e.target.files&&e.target.files[0];if(!f)return;
+    var r=new FileReader();
+    r.onload=function(){show(r.result);try{localStorage.setItem(KEY,r.result)}catch(e){}};
+    r.readAsDataURL(f);
+  });
+})();
+</script>
+
+</body></html>
